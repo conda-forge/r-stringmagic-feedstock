@@ -3,7 +3,7 @@
 
 package:
   name: r-stringmagic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9584824bc4868eb659e588960c35305848cf9c907f308a69ca46e22e75f98c49
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
